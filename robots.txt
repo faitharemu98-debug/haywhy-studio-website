@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faitharemu98-debug.github.io/haywhy-studio-website/sitemap.xml
