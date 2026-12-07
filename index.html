@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101010">
-  <meta name="description" content="Haywhy Studio provides professional ghostwriting and content writing for authors, entrepreneurs, publishers and brands across Africa and worldwide.">
+  <meta name="description" content="Haywhy Studio provides professional ghostwriting, book writing, editing and content writing for authors, entrepreneurs and brands worldwide."><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:title" content="Haywhy Studio | Your Ideas. Our Words. Your Legacy."><meta property="og:description" content="Thoughtful writing for the stories, knowledge and ideas you want the world to remember."><meta property="og:url" content="https://faitharemu98-debug.github.io/haywhy-studio-website/">
   <title>Haywhy Studio | Your Ideas. Our Words. Your Legacy.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,7 @@
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a href="about.html">About</a><a href="catalogue.html">Bookshelf</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="faq.html">FAQ</a>
+      <a href="#home">Home</a><a href="about.html">About Us</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a><a href="catalogue.html">Bookshelf</a><a href="faq.html">FAQ</a>
       <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
     </nav>
   </header>
@@ -131,7 +131,16 @@
         <a class="contact-link" href="https://wa.me/2347088665869?text=Hello%20Haywhy%20Studio%2C%20I%27d%20like%20to%20discuss%20a%20writing%20project." target="_blank" rel="noopener"><span>WHATSAPP</span><strong>+234 708 866 5869</strong><b>↗</b></a>
         <a class="contact-link" href="https://tinyurl.com/3fcdxhu4" target="_blank" rel="noopener"><span>LINKEDIN</span><strong>Connect with Haywhy Studio</strong><b>↗</b></a>
         <div class="contact-location"><span>LOCATION</span><p>Serving clients in Africa and worldwide.</p></div>
-        <a class="button button-gold contact-button" href="https://wa.me/2347088665869?text=Hello%20Haywhy%20Studio%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Discuss your project <span>↗</span></a>
+        <form class="contact-form" id="contact-form">
+          <h3>Send a project enquiry</h3>
+          <label for="contact-name">Your name</label><input id="contact-name" name="name" autocomplete="name" required placeholder="Enter your name">
+          <label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+          <label for="contact-service">What do you need?</label><select id="contact-service" name="service" required><option value="">Choose a service</option><option>Book & eBook ghostwriting</option><option>Fiction & novel writing</option><option>Non-fiction writing</option><option>Articles & blog content</option><option>Editing & proofreading</option><option>Other project</option></select>
+          <label for="contact-message">Tell us about your project</label><textarea id="contact-message" name="message" rows="5" required placeholder="Share a few details about your idea, goals and timeline..."></textarea>
+          <button class="button button-gold" type="submit">Send enquiry <span>↗</span></button>
+          <p class="form-note">Your email app will open with your enquiry ready to send. No payment or checkout is required.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>        <a class="button button-gold contact-button" href="https://wa.me/2347088665869?text=Hello%20Haywhy%20Studio%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Discuss your project <span>↗</span></a>
       </div>
     </section>
   </main>
