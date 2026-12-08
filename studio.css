@@ -11,3 +11,7 @@ body{background-color:var(--bg);background-image:linear-gradient(rgba(12,12,11,.
 .section.alt{background-image:linear-gradient(rgba(15,15,14,.91),rgba(15,15,14,.94)),url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=80');background-position:center;background-size:cover;background-attachment:fixed}
 .quote{background-image:linear-gradient(rgba(20,18,14,.88),rgba(20,18,14,.9)),url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1600&q=80');background-position:center;background-size:cover}
 @media(max-width:700px){body,.section.alt{background-attachment:scroll}}
+
+.book-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.book-gallery figure{margin:0;position:relative;min-height:270px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}.book-gallery img{width:100%;height:300px;object-fit:cover;transition:transform .45s;filter:saturate(.82)}.book-gallery figure:hover img{transform:scale(1.045)}.book-gallery figcaption{padding:13px 16px;color:var(--gold2);font:600 1rem 'Playfair Display';background:#151513}
+@media(max-width:700px){.book-gallery{grid-template-columns:1fr 1fr;gap:12px}.book-gallery figure:last-child{grid-column:1/-1}.book-gallery img{height:220px}}
+@media(max-width:420px){.book-gallery{grid-template-columns:1fr}.book-gallery figure:last-child{grid-column:auto}.book-gallery img{height:240px}}
